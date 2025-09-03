@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2c94ab74c33faa1090d49f3ed40131ee" label="record" max_length="40" name="x_378345_record_record" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="name " max_length="40" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number 2" max_length="40" name="number_2" type="string"/>
+        <element label="Number" max_length="40" name="number" type="integer"/>
+    </element>
+</database>
